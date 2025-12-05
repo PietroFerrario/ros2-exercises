@@ -40,10 +40,10 @@ More advanced ROS2 topics
 A complete ROS 2 simulation setup for a custom mobile robot with a small arm and camera. Includes URDF modeling, Gazebo spawning, ROS–Gazebo bridging, RViz visualization, and control interfaces for base motion, joint actuation, and camera streaming.
 
 How to Run: 
-- `ros2 launch my_robot_bringup my_robot_gazebo.launch.xml`
+`ros2 launch my_robot_bringup my_robot_gazebo.launch.xml`
 
 ### Action-based turtle control using lifecycle nodes
 A ROS2 example that integrates lifecycle nodes, component containers, and action servers. Two TurtleController components are loaded into a shared container, brought through lifecycle transitions, and used to control individual turtles in Turtlesim through action goals.
 
 How to Run: 
-- `ros2 launch my_robot_bringup final_project.launch.xml`
+`ros2 launch my_robot_bringup final_project.launch.xml`
