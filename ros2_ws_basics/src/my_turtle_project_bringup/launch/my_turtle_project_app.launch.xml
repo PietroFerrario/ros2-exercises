@@ -1,0 +1,13 @@
+<launch>
+    <node pkg="turtlesim" exec="turtlesim_node"/>
+    <node pkg="my_turtle_pkg" exec="turtle_controller" name="turtle_controller">
+        <!-- <param name="catch_closet_turtle_first" value="true" /> -->
+        <param from="$(find-pkg-share my_turtle_project_bringup)/config/turtle_controller_config.yaml"/>
+    </node>
+    <node pkg="my_turtle_pkg" exec="turtle_spawner" name="turtle_spawner" >
+        <!-- <param name="spawn_frequency" value="1.0" />
+        <param name="turtle_name_prefix" value="idiot" /> -->
+        <param from="$(find-pkg-share my_turtle_project_bringup)/config/turtle_spawner_config.yaml"/>
+
+    </node>
+</launch>

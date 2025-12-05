@@ -1,0 +1,4 @@
+/turtle_spawner:
+  ros__parameters:
+    spawn_frequency: 1.0
+    turtle_name_prefix: "idiot"

@@ -1,0 +1,3 @@
+/turtle_controller:
+  ros__parameters:
+    catch_closet_turtle_first: true
